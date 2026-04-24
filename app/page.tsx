@@ -1,65 +1,74 @@
-import Image from "next/image";
-
-export default function Home() {
+export default function NetflixLogin() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    
+    <div 
+      className="relative min-h-screen bg-cover bg-center"
+      style={{ backgroundImage: "url('https://assets.nflxext.com/ffe/siteui/vlv3/74d3738b-9ad0-4f04-a0c7-dc393f595991/web/PH-en-20241007-TRIFECTA-perspective_74d3738b-9ad0-4f04-a0c7-dc393f595991_large.jpg')" }}
+    >
+      
+      <div className="absolute inset-0 bg-black/50"></div>
+
+     
+      <div className="relative z-10 p-8">
+        <h1 className="text-red-600 text-4xl font-black tracking-tighter">NETFLIX</h1>
+      </div>
+
+      
+      <div className="relative z-10 flex justify-center items-center">
+        <div className="bg-black/75 p-16 rounded-md w-[450px] text-white">
+          
+          <h2 className="text-3xl font-bold mb-8">Sign In</h2>
+
+ 
+          <form className="flex flex-col gap-4">
+            <input 
+              type="text" 
+              placeholder="Email or mobile number"
+              className="w-full p-4 bg-gray-900/50 border border-gray-500 rounded text-white focus:outline-none focus:ring-2 focus:ring-white"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            
+            <input 
+              type="password" 
+              placeholder="Password"
+              className="w-full p-4 bg-gray-900/50 border border-gray-500 rounded text-white focus:outline-none focus:ring-2 focus:ring-white"
+            />
+
+            <button className="bg-red-600 hover:bg-red-700 text-white font-bold py-3 mt-4 rounded transition">
+              Sign In
+            </button>
+            
+            <p className="text-center text-gray-400 cursor-pointer hover:underline text-sm">
+              OR
+            </p>
+            
+            <button className="bg-gray-500/30 hover:bg-gray-500/40 text-white font-bold py-3 rounded transition">
+              Use a sign-in code
+            </button>
+
+            <p className="text-center hover:underline cursor-pointer">
+              Forgot password?
+            </p>
+          </form>
+
+         
+          <div className="mt-12 space-y-4">
+            <div className="flex items-center gap-2">
+              <input type="checkbox" className="w-4 h-4 cursor-pointer" id="remember" />
+              <label htmlFor="remember" className="text-sm cursor-pointer">Remember me</label>
+            </div>
+
+            <p className="text-gray-400">
+              New to Netflix? <span className="text-white font-bold cursor-pointer hover:underline">Sign up now.</span>
+            </p>
+            
+            <p className="text-xs text-gray-400">
+              This page is protected by Google reCAPTCHA. 
+              <span className="text-blue-500 hover:underline cursor-pointer"> Learn more.</span>
+            </p>
+          </div>
+
         </div>
-      </main>
+      </div>
     </div>
   );
 }
